@@ -1,0 +1,117 @@
+<?xml version="1.0"?>
+<!--
+  ⌚ GlucoBite Face — ciferník GlucoBite (W-CIF, 23. 10. 2026).
+  Návrh: garmin-widget/docs/NAVRH-CIFERNIK-C2-2026-10-23.md (C2 „velký graf" + C3 úsporný režim).
+
+  ⭐ CO TO JE A CO NE
+  * Ciferník ⛔ NEMÁ síť, pozadí ani párování. Glykémii, IOB, časy a 3h řadu bere
+    JEN z complication „GB DATA" widgetu GlucoBite (≥ 1.29.0, `access="private"`).
+  * ⇒ ⚠️ Musí být podepsaný STEJNÝM `developer_key` jako widget, jinak `private`
+    complication neuvidí (build-cifernik.ps1 bere klíč widgetu, ⛔ nikdy kopii).
+  * ⛔ Žádný výpočet dávky ani IOB. ⛔ Ciferník NENÍ alarm — alarmy jsou v telefonu.
+
+  ⭐ ZAŘÍZENÍ = stejný seznam jako widget (0.3.0, #15, 27. 10. 2026: 69 modelů ze SDK 9.2.0,
+  matice docs/MATICE-HODINEK-GARMIN.md). Ciferník bez widgetu nemá data ⇒ modely, kde widget
+  neběží (Instinct 3 Solar, Instinct E), ⛔ ani tady.
+  Nejtěsnější jsou fr255s / fr255sm (218×218, MIP) — rozvržení ladit tam.
+
+  ⭐ OPRÁVNĚNÍ
+  * ComplicationSubscriber — čtení „GB DATA".
+  * SensorHistory — pole Body Battery (volitelné v nastavení).
+  ⛔ Communications / Background ZÁMĚRNĚ NE.
+-->
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application
+        id="00000000-0000-4000-8000-000000000002"
+        type="watchface"
+        name="@Strings.AppName"
+        entry="GlucoBiteFaceApp"
+        launcherIcon="@Drawables.LauncherIcon"
+        minApiLevel="5.0.0"
+        version="0.3.0">
+        <iq:products>
+            <!-- #15 (27. 10. 2026): vsechny modely ze SDK 9.2.0 od generace Venu Sq 2 (CIQ >= 5.0, glance + watchface),
+                 ktere prosly prekladem a simulatorem. Matice: docs/MATICE-HODINEK-GARMIN.md (+ .json).
+                 ⛔ Instinct 3 Solar 45/50 mm, Instinct E 40/45 mm ZAMERNE NE: pozadi 32 kB (34 490 > 32 768 B),
+                 glance 32 kB, displej 1 bit. ID = slozky v SDK Devices/, ⛔ nehadat. -->
+            <iq:product id="approachs50"/>
+            <iq:product id="approachs7042mm"/>
+            <iq:product id="approachs7047mm"/>
+            <iq:product id="d2airx10"/>
+            <iq:product id="d2mach1"/>
+            <iq:product id="d2mach2"/>
+            <iq:product id="d2mach2pro"/>
+            <iq:product id="descentg2"/>
+            <iq:product id="descentmk343mm"/>
+            <iq:product id="descentmk351mm"/>
+            <iq:product id="enduro3"/>
+            <iq:product id="epix2"/>
+            <iq:product id="epix2pro42mm"/>
+            <iq:product id="epix2pro47mm"/>
+            <iq:product id="epix2pro51mm"/>
+            <iq:product id="fenix7"/>
+            <iq:product id="fenix7pro"/>
+            <iq:product id="fenix7pronowifi"/>
+            <iq:product id="fenix7s"/>
+            <iq:product id="fenix7spro"/>
+            <iq:product id="fenix7x"/>
+            <iq:product id="fenix7xpro"/>
+            <iq:product id="fenix7xpronowifi"/>
+            <iq:product id="fenix843mm"/>
+            <iq:product id="fenix847mm"/>
+            <iq:product id="fenix8pro47mm"/>
+            <iq:product id="fenix8solar47mm"/>
+            <iq:product id="fenix8solar51mm"/>
+            <iq:product id="fenix943mm"/>
+            <iq:product id="fenix947mm"/>
+            <iq:product id="fenix9pro43mm"/>
+            <iq:product id="fenix9pro47mm"/>
+            <iq:product id="fenix9pro51mm"/>
+            <iq:product id="fenix9prosolar47mm"/>
+            <iq:product id="fenix9prosolar51mm"/>
+            <iq:product id="fenixe"/>
+            <iq:product id="fr165"/>
+            <iq:product id="fr165m"/>
+            <iq:product id="fr170"/>
+            <iq:product id="fr170m"/>
+            <iq:product id="fr255"/>
+            <iq:product id="fr255m"/>
+            <iq:product id="fr255s"/>
+            <iq:product id="fr255sm"/>
+            <iq:product id="fr265"/>
+            <iq:product id="fr265s"/>
+            <iq:product id="fr57042mm"/>
+            <iq:product id="fr57047mm"/>
+            <iq:product id="fr70"/>
+            <iq:product id="fr955"/>
+            <iq:product id="fr965"/>
+            <iq:product id="fr970"/>
+            <iq:product id="instinct3amoled45mm"/>
+            <iq:product id="instinct3amoled50mm"/>
+            <iq:product id="instinctcrossoveramoled"/>
+            <iq:product id="marq2"/>
+            <iq:product id="marq2aviator"/>
+            <iq:product id="venu2"/>
+            <iq:product id="venu2plus"/>
+            <iq:product id="venu2s"/>
+            <iq:product id="venu3"/>
+            <iq:product id="venu3s"/>
+            <iq:product id="venu441mm"/>
+            <iq:product id="venu445mm"/>
+            <iq:product id="venusq2"/>
+            <iq:product id="venusq2m"/>
+            <iq:product id="venux1"/>
+            <iq:product id="vivoactive5"/>
+            <iq:product id="vivoactive6"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="ComplicationSubscriber"/>
+            <iq:uses-permission id="SensorHistory"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>ces</iq:language>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

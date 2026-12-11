@@ -1,0 +1,131 @@
+# GlucoBite hodinky (verejne repo) - CI. N6/N10, run7 4. 11. 2026.
+# Zasady jako v jadru: akce pripnute plnym SHA, minimalni prava, bez tajemstvi.
+# ⛔ Preklad monkeyc tu (zatim) NENI: Connect IQ SDK se stahuje pres SDK Manager
+#    s prijetim licence Garmin a preklad potrebuje developer_key. Klic se do CI
+#    nikdy nedava (ani jednorazovy, dokud neni overene, ze ho SDK v CI vubec pusti).
+#    Preklad = scripts/sestav-hodinky.ps1 na vlastnim PC (docs/navody/hodinky-sestaveni/NAVOD.md).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  strazce:
+    name: Klic a vystupy sestaveni nepatri do gitu
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Znacka stagingu (DD-5) - soukroma generalka sem nepatri
+        run: |
+          if [ -e .glucobite-staging-nikdy-verejne ]; then
+            echo "::error::Tohle je STAGING export (soukroma generalka) - do verejneho repa nepatri."
+            exit 1
+          fi
+      - name: Zakazane soubory
+        run: |
+          set -euo pipefail
+          VZOR='(^|/)developer_key|\.der$|\.pem$|\.prg$|\.iq$|(^|/)glucobite\.config\.json$|\.vlastni\.(xml|jungle)$|(^|/)hodinky-vystup/|GlucoBiteServer\.mc$'
+          # VS-2 (20. 11. 2026): binarky vydani a slozky build/ bin/ - zadna binarka nikdy ve verejnem repu
+          VZOR="$VZOR"'|\.apk$|\.aab$|\.so$|\.jar$|\.aar$|\.dex$|\.exe$|\.dll$|\.class$|\.wasm$|\.img$|\.iso$|\.zip$|\.7z$|(^|/)build/|(^|/)bin/'
+          if git -c core.quotepath=false ls-files | grep -Ei "$VZOR"; then
+            echo "::error::Soubory vyse do verejneho repa nepatri (klic, binarka .prg/.apk/..., build/ bin/, vlastni konfigurace)."
+            exit 1
+          fi
+      - name: Pojistka gitleaks (DD-16) - PR nemeni .gitleaks* ani nepridava gitleaks:allow
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          git fetch --no-tags --depth 1 origin "$BASE_SHA"
+          # R8O-A2: .gitattributes (`-diff`, `binary`, textconv) by schoval obsah pred kontrolou nize
+          if git -c core.quotepath=false diff --name-only --no-renames "$BASE_SHA" HEAD | grep -E '(^|/)\.git(leaks|attributes)'; then
+            echo "::error::PR meni konfiguraci gitleaks (.gitleaks.toml / .gitleaksignore) nebo .gitattributes - to dela jen spravce, samostatne."
+            exit 1
+          fi
+          if git diff -a --no-textconv --no-ext-diff "$BASE_SHA" HEAD | grep -aE '^\+' | grep -aiF 'gitleaks:allow' >/dev/null; then
+            echo "::error::PR pridava 'gitleaks:allow' - vyjimky z kontroly tajemstvi schvaluje jen spravce."
+            exit 1
+          fi
+      - name: gitleaks (obraz pripnuty digestem, vychozi pravidla - K7-26; konfigurace mimo strom PR - DD-16)
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/gl"
+          printf '[extend]\nuseDefault = true\n' > "$RUNNER_TEMP/gl/gitleaks.toml"
+          docker run --rm --network none -v "$PWD:/strom:ro" -v "$RUNNER_TEMP/gl:/cfg:ro" \
+            zricethezav/gitleaks:v8.21.2@sha256:0e99e8821643ea5b235718642b93bb32486af9c8162c8b8731f7cbdc951a7f46 \
+            dir /strom --no-banner --redact --config /cfg/gitleaks.toml --exit-code 1
+
+  dco:
+    name: DCO (Signed-off-by v kazdem commitu)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Kontrola Signed-off-by
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          chybi=0
+          for c in $(git rev-list --no-merges "$BASE_SHA..$HEAD_SHA"); do
+            autor=$(git log -1 --format='%ae' "$c")
+            # K7-6: e-mail jako PEVNY retezec (grep -F) - adresa noreply s "+" neni regex
+            if ! git log -1 --format='%B' "$c" | grep -iE '^Signed-off-by: .+ <[^>]+>[[:space:]]*$' | grep -qiF -- "<${autor}>"; then
+              echo "::error::commit $c nema 'Signed-off-by:' se stejnym e-mailem jako autor (git commit -s)"
+              chybi=1
+            fi
+          done
+          exit "$chybi"
+
+  workflow-lint:
+    name: Kontrola workflow (zizmor)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: zizmor (offline)
+        run: |
+          python3 -m pip install --disable-pip-version-check zizmor==1.32.0
+          zizmor --offline --min-severity low .github/workflows
+
+  sestav-hodinky-test:
+    name: Skript sestaveni (statika + funkce v PowerShellu)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install --disable-pip-version-check pytest==8.1.1
+      - name: pytest (pwsh je na ubuntu runneru predinstalovany)
+        # Linux nema USERPROFILE (skript je pro Windows) => vychozi -Domov by spadl v Join-Path.
+        env:
+          USERPROFILE: /tmp/gb-profil
+        run: python3 -m pytest -q -p no:cacheprovider scripts/tests

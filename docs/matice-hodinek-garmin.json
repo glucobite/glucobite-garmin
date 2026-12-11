@@ -1,0 +1,2338 @@
+{
+ "meta": {
+  "datum": "2026-10-27",
+  "sdk": "Connect IQ SDK 9.2.0 (2026-06-09)",
+  "widget": "1.31.0",
+  "cifernik": "0.3.0",
+  "testovano": "simulátor Connect IQ SDK 9.2.0 (všechny modely, vymyšlená data); fyzicky viz fyzicky_overeno",
+  "fyzicky_overeno": [
+   {
+    "id": "venusq2",
+    "co": "widget 1.30.0 + ciferník 0.2.0 (hodinky autora, denní provoz); 1.31.0 / 0.3.0 na těchto hodinkách jen simulátor",
+    "verze": "widget 1.30.0 + ciferník 0.2.0"
+   },
+   {
+    "id": "vivoactive6",
+    "co": "widget 1.31.0 + ciferník 0.3.0 (hodinky autora, od 18. 11. 2026)",
+    "verze": "widget 1.31.0 + ciferník 0.3.0"
+   }
+  ],
+  "legenda": {
+   "✅": "přeloženo a v simulátoru vykresleno bez chyby",
+   "⚠️": "funguje s výhradou (viz poznámka)",
+   "⛔": "nepodporováno (viz poznámka)"
+  },
+  "chybi_v_sdk": [
+   "Approach S72 43 mm",
+   "Approach S72 47 mm",
+   "Enduro 4",
+   "MARQ (Gen 3)"
+  ]
+ },
+ "zarizeni": [
+  {
+   "id": "approachs50",
+   "model": "Approach S50",
+   "rodina": "Approach",
+   "ciq": "5.1.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "approachs7042mm",
+   "model": "Approach S70 42mm",
+   "rodina": "Approach",
+   "ciq": "5.1.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "approachs7047mm",
+   "model": "Approach S70 47mm",
+   "rodina": "Approach",
+   "ciq": "5.1.0",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "d2airx10",
+   "model": "D2 Air X10",
+   "rodina": "D2",
+   "ciq": "5.0.0",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "d2mach1",
+   "model": "D2 Mach 1",
+   "rodina": "D2",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "d2mach2",
+   "model": "D2 Mach 2",
+   "rodina": "D2",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "d2mach2pro",
+   "model": "D2 Mach 2 Pro",
+   "rodina": "D2",
+   "ciq": "6.0.0",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "descentg2",
+   "model": "Descent G2",
+   "rodina": "Descent",
+   "ciq": "5.1.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "descentmk343mm",
+   "model": "Descent Mk3 43mm / Mk3i 43mm",
+   "rodina": "Descent",
+   "ciq": "5.1.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "descentmk351mm",
+   "model": "Descent Mk3i 51mm",
+   "rodina": "Descent",
+   "ciq": "5.1.0",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "enduro3",
+   "model": "Enduro 3",
+   "rodina": "Enduro",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 280,
+    "vyska": 280,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "epix2",
+   "model": "epix (Gen 2) / quatix 7 Sapphire",
+   "rodina": "epix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "epix2pro42mm",
+   "model": "epix Pro (Gen 2) 42mm",
+   "rodina": "epix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "epix2pro47mm",
+   "model": "epix Pro (Gen 2) 47mm / quatix 7 Pro",
+   "rodina": "epix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "epix2pro51mm",
+   "model": "epix Pro (Gen 2) 51mm / D2 Mach 1 Pro / tactix 7 – AMOLED Edition",
+   "rodina": "epix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix7",
+   "model": "fēnix 7 / quatix 7",
+   "rodina": "fēnix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 260,
+    "vyska": 260,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix7pro",
+   "model": "fēnix 7 Pro",
+   "rodina": "fēnix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 260,
+    "vyska": 260,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix7pronowifi",
+   "model": "fēnix 7 Pro - Solar Edition (no Wi-Fi)",
+   "rodina": "fēnix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 260,
+    "vyska": 260,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix7s",
+   "model": "fēnix 7S",
+   "rodina": "fēnix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 240,
+    "vyska": 240,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix7spro",
+   "model": "fēnix 7S Pro",
+   "rodina": "fēnix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 240,
+    "vyska": 240,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix7x",
+   "model": "fēnix 7X / tactix 7 / quatix 7X Solar / Enduro 2",
+   "rodina": "fēnix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 280,
+    "vyska": 280,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix7xpro",
+   "model": "fēnix 7X Pro",
+   "rodina": "fēnix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 280,
+    "vyska": 280,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix7xpronowifi",
+   "model": "fēnix 7X Pro - Solar Edition (no Wi-Fi)",
+   "rodina": "fēnix",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 280,
+    "vyska": 280,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix843mm",
+   "model": "fēnix 8 43mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix847mm",
+   "model": "fēnix 8 47mm / 51mm / tactix 8 47mm / 51mm / quatix 8 47mm / 51mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix8pro47mm",
+   "model": "fēnix 8 Pro 47mm / 51mm / MicroLED / quatix 8 Pro 47mm / 51mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix8solar47mm",
+   "model": "fēnix 8 Solar 47mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 260,
+    "vyska": 260,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix8solar51mm",
+   "model": "fēnix 8 Solar 51mm / tactix 8 Solar 51mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 280,
+    "vyska": 280,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix943mm",
+   "model": "fēnix 9 43mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.3",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix947mm",
+   "model": "fēnix 9 47mm / 51mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.3",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix9pro43mm",
+   "model": "fēnix 9 Pro 43mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.3",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix9pro47mm",
+   "model": "fēnix 9 Pro 47mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.3",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix9pro51mm",
+   "model": "fēnix 9 Pro 51mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.3",
+   "displej": {
+    "sirka": 466,
+    "vyska": 466,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenix9prosolar47mm",
+   "model": "fēnix 9 Pro Solar 47mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.3",
+   "displej": {
+    "sirka": 260,
+    "vyska": 260,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): úzká karta má okraj 16 % (dřív 9 % — „IOB 12,5“ useklo číslici); když se IOB nevejde, bez jednotky nebo vlevo dole místo „mmol/L“."
+  },
+  {
+   "id": "fenix9prosolar51mm",
+   "model": "fēnix 9 Pro Solar 51mm",
+   "rodina": "fēnix",
+   "ciq": "6.0.3",
+   "displej": {
+    "sirka": 280,
+    "vyska": 280,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fenixe",
+   "model": "fēnix E",
+   "rodina": "fēnix",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fr165",
+   "model": "Forerunner 165",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): IOB vpravo bez jednotky („IOB 1,5“); širší IOB (≥ 10 j) vlevo dole místo „mmol/L“ — nikdy useknuté obloukem."
+  },
+  {
+   "id": "fr165m",
+   "model": "Forerunner 165 Music",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): IOB vpravo bez jednotky („IOB 1,5“); širší IOB (≥ 10 j) vlevo dole místo „mmol/L“ — nikdy useknuté obloukem."
+  },
+  {
+   "id": "fr170",
+   "model": "Forerunner 170",
+   "rodina": "Forerunner",
+   "ciq": "6.0.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): IOB vpravo bez jednotky („IOB 1,5“); širší IOB (≥ 10 j) vlevo dole místo „mmol/L“ — nikdy useknuté obloukem."
+  },
+  {
+   "id": "fr170m",
+   "model": "Forerunner 170 Music",
+   "rodina": "Forerunner",
+   "ciq": "6.0.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): IOB vpravo bez jednotky („IOB 1,5“); širší IOB (≥ 10 j) vlevo dole místo „mmol/L“ — nikdy useknuté obloukem."
+  },
+  {
+   "id": "fr255",
+   "model": "Forerunner 255",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 260,
+    "vyska": 260,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 524288,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Paměť aplikace 512 kB (ostatní 768 kB) — widget potřebuje ~90 kB, rezerva dost."
+  },
+  {
+   "id": "fr255m",
+   "model": "Forerunner 255 Music",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 260,
+    "vyska": 260,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fr255s",
+   "model": "Forerunner 255s",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 218,
+    "vyska": 218,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 524288,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Nejmenší displej v matici (218×218). Paměť aplikace 512 kB — widget ~90 kB. Glance (G-6): IOB se vpravo nevejde ⇒ krátké „IOB 1,5“ vlevo dole místo „mmol/L“ (dřív chybělo úplně)."
+  },
+  {
+   "id": "fr255sm",
+   "model": "Forerunner 255s Music",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 218,
+    "vyska": 218,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Nejmenší displej v matici (218×218). Glance (G-6): IOB se vpravo nevejde ⇒ krátké „IOB 1,5“ vlevo dole místo „mmol/L“ (dřív chybělo úplně)."
+  },
+  {
+   "id": "fr265",
+   "model": "Forerunner 265",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fr265s",
+   "model": "Forerunner 265s",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 360,
+    "vyska": 360,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fr57042mm",
+   "model": "Forerunner 570 42mm",
+   "rodina": "Forerunner",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fr57047mm",
+   "model": "Forerunner 570 47mm",
+   "rodina": "Forerunner",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fr70",
+   "model": "Forerunner 70",
+   "rodina": "Forerunner",
+   "ciq": "6.0.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-2, simulátor s „IOB 1,5 j“ i „IOB 12,5 j“): IOB vpravo bez jednotky („IOB 1,5“); širší IOB (≥ 10 j) vlevo dole místo „mmol/L“ — nikdy useknuté obloukem."
+  },
+  {
+   "id": "fr955",
+   "model": "Forerunner 955 / Solar",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 260,
+    "vyska": 260,
+    "tvar": "kulatý",
+    "typ": "MIP",
+    "bitu": 8
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fr965",
+   "model": "Forerunner 965",
+   "rodina": "Forerunner",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "fr970",
+   "model": "Forerunner 970",
+   "rodina": "Forerunner",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "instinct3amoled45mm",
+   "model": "Instinct 3 AMOLED 45mm",
+   "rodina": "Instinct",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-6): pravý konec karty před kruhovým okénkem displeje (40 % šířky) ⇒ IOB i stáří viditelné (dřív pod okénkem). Hlavní strana a ciferník OK."
+  },
+  {
+   "id": "instinct3amoled50mm",
+   "model": "Instinct 3 AMOLED 50mm",
+   "rodina": "Instinct",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Glance (G-6): pravý konec karty před kruhovým okénkem displeje (40 % šířky) ⇒ IOB i stáří viditelné (dřív pod okénkem). Hlavní strana a ciferník OK."
+  },
+  {
+   "id": "instinct3solar45mm",
+   "model": "Instinct 3 Solar 45mm / 50mm",
+   "rodina": "Instinct",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 176,
+    "vyska": 176,
+    "tvar": "poloosmiúhelník",
+    "typ": "MIP",
+    "bitu": 1
+   },
+   "limity_B": {
+    "aplikace": 131072,
+    "glance": 32768,
+    "pozadi": 32768,
+    "cifernik": 65536
+   },
+   "widget": {
+    "preklad": false,
+    "pozadi_prg_B": null,
+    "chyba": "ERROR: PRG generated exceeds the memory limit of 'background' applications for device id 'instinct3solar45mm': 34490 bytes used out of 32768 available bytes."
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "⛔",
+   "glance_stav": "⛔",
+   "cifernik_stav": "⛔",
+   "v_manifestu": false,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Pozadí jen 32 kB: překladač odmítl widget (34 490 > 32 768 B), glance má taky jen 32 kB (widget potřebuje ~50 kB). Ciferník by se přeložil, ale bez widgetu nemá data a v simulátoru glykémie koliduje s kruhovým okénkem displeje. ⇒ v manifestu ⛔ není."
+  },
+  {
+   "id": "instinctcrossoveramoled",
+   "model": "Instinct Crossover AMOLED",
+   "rodina": "Instinct",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "⚠️",
+   "glance_stav": "⚠️",
+   "cifernik_stav": "⚠️",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Hybrid s fyzickými ručičkami: v simulátoru ručičky leží přes text (glykémie čitelná, část řádků zakrytá). Jak se ručičky chovají při widgetu na zápěstí, neověřeno."
+  },
+  {
+   "id": "instincte40mm",
+   "model": "Instinct E 40mm",
+   "rodina": "Instinct",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 166,
+    "vyska": 166,
+    "tvar": "poloosmiúhelník",
+    "typ": "MIP",
+    "bitu": 1
+   },
+   "limity_B": {
+    "aplikace": 131072,
+    "glance": 32768,
+    "pozadi": 32768,
+    "cifernik": 65536
+   },
+   "widget": {
+    "preklad": false,
+    "pozadi_prg_B": null,
+    "chyba": "ERROR: PRG generated exceeds the memory limit of 'background' applications for device id 'instincte40mm': 34490 bytes used out of 32768 available bytes."
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "⛔",
+   "glance_stav": "⛔",
+   "cifernik_stav": "⛔",
+   "v_manifestu": false,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Totéž co Instinct 3 Solar: pozadí a glance 32 kB, displej 1 bit s kruhovým okénkem. ⇒ v manifestu ⛔ není."
+  },
+  {
+   "id": "instincte45mm",
+   "model": "Instinct E 45mm",
+   "rodina": "Instinct",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 176,
+    "vyska": 176,
+    "tvar": "poloosmiúhelník",
+    "typ": "MIP",
+    "bitu": 1
+   },
+   "limity_B": {
+    "aplikace": 131072,
+    "glance": 32768,
+    "pozadi": 32768,
+    "cifernik": 65536
+   },
+   "widget": {
+    "preklad": false,
+    "pozadi_prg_B": null,
+    "chyba": "ERROR: PRG generated exceeds the memory limit of 'background' applications for device id 'instincte45mm': 34490 bytes used out of 32768 available bytes."
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "⛔",
+   "glance_stav": "⛔",
+   "cifernik_stav": "⛔",
+   "v_manifestu": false,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Totéž co Instinct 3 Solar: pozadí a glance 32 kB, displej 1 bit s kruhovým okénkem. ⇒ v manifestu ⛔ není."
+  },
+  {
+   "id": "marq2",
+   "model": "MARQ (Gen 2) Athlete / Adventurer / Captain / Golfer / Carbon Edition / Commander - Carbon Edition",
+   "rodina": "MARQ",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "marq2aviator",
+   "model": "MARQ (Gen 2) Aviator",
+   "rodina": "MARQ",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venu2",
+   "model": "Venu 2",
+   "rodina": "Venu",
+   "ciq": "5.0.0",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venu2plus",
+   "model": "Venu 2 Plus",
+   "rodina": "Venu",
+   "ciq": "5.0.0",
+   "displej": {
+    "sirka": 416,
+    "vyska": 416,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venu2s",
+   "model": "Venu 2S",
+   "rodina": "Venu",
+   "ciq": "5.0.0",
+   "displej": {
+    "sirka": 360,
+    "vyska": 360,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venu3",
+   "model": "Venu 3",
+   "rodina": "Venu",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venu3s",
+   "model": "Venu 3S",
+   "rodina": "Venu",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venu441mm",
+   "model": "Venu 4 41mm",
+   "rodina": "Venu",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venu445mm",
+   "model": "Venu 4 45mm / D2 Air X15",
+   "rodina": "Venu",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 454,
+    "vyska": 454,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venusq2",
+   "model": "Venu Sq 2",
+   "rodina": "Venu Sq",
+   "ciq": "5.0.0",
+   "displej": {
+    "sirka": 320,
+    "vyska": 360,
+    "tvar": "hranatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": true,
+   "fyzicky_verze": "widget 1.30.0 + ciferník 0.2.0",
+   "poznamka": "Hranatý; referenční model majitele (widget i ciferník denně v provozu)."
+  },
+  {
+   "id": "venusq2m",
+   "model": "Venu Sq 2 Music",
+   "rodina": "Venu Sq",
+   "ciq": "5.0.0",
+   "displej": {
+    "sirka": 320,
+    "vyska": 360,
+    "tvar": "hranatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "venux1",
+   "model": "Venu X1",
+   "rodina": "Venu X",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 448,
+    "vyska": 486,
+    "tvar": "hranatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": "Hranatý se zaoblenými rohy: patička hlavní strany byla useknutá rohem ⇒ opraveno ve widgetu 1.31.0 (#15), v simulátoru po opravě OK."
+  },
+  {
+   "id": "vivoactive5",
+   "model": "vívoactive 5",
+   "rodina": "vívoactive",
+   "ciq": "5.2.0",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": null,
+   "fyzicky_verze": null,
+   "poznamka": ""
+  },
+  {
+   "id": "vivoactive6",
+   "model": "vívoactive 6",
+   "rodina": "vívoactive",
+   "ciq": "6.0.2",
+   "displej": {
+    "sirka": 390,
+    "vyska": 390,
+    "tvar": "kulatý",
+    "typ": "AMOLED",
+    "bitu": 16
+   },
+   "limity_B": {
+    "aplikace": 786432,
+    "glance": 65536,
+    "pozadi": 65536,
+    "cifernik": 131072
+   },
+   "widget": {
+    "preklad": true,
+    "pozadi_prg_B": 29840,
+    "chyba": null
+   },
+   "cifernik_preklad": true,
+   "widget_stav": "✅",
+   "glance_stav": "✅",
+   "cifernik_stav": "✅",
+   "v_manifestu": true,
+   "fyzicky": true,
+   "fyzicky_verze": "widget 1.30.1 + ciferník 0.2.1",
+   "poznamka": "Majitel 26. 10. 2026: widget 1.30.1 + ciferník 0.2.1 OK, glance byl oříznutý ⇒ opraveno v 1.31.0 (v simulátoru OK, na zápěstí ověřit)."
+  }
+ ]
+}

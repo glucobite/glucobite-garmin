@@ -1,0 +1,36 @@
+name: "⌚ Widget / ciferník / sestavení pro hodinky"
+description: Widget neukazuje glykémii, sestavení přes scripts/sestav-hodinky.ps1 nejde, model hodinek chybí.
+labels: ["hodinky"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⛔ **Nikdy nevkládejte `developer_key`, `glucobite.config.json` s adresou, kterou nechcete zveřejnit, ani párovací kód.**
+        ⭐ Hodinky jsou jen doplněk — alarmy dělá appka v telefonu (a oficiální aplikace senzoru).
+        🚑 Zdravotní potíž teď = **155 / 112**.
+  - type: input
+    id: verze
+    attributes:
+      label: Verze widgetu / ciferníku, model hodinek, verze Connect IQ SDK
+      description: Verzi widgetu ukazují hodinky na stránce 16/19 „Zarizeni“, řádek „Verze“.
+      placeholder: "Sestava 1.0.0 — widget 1.31.0, ciferník 0.3.0, vívoactive 6, SDK 9.2.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: druh
+    attributes:
+      label: Co se děje
+      options: ["sestavení (sestav-hodinky.ps1) spadne", "widget neukazuje data", "párování nejde", "ciferník", "model hodinek není v matici", "jiné"]
+    validations:
+      required: true
+  - type: input
+    id: kod
+    attributes:
+      label: Kód kroku ze skriptu (K1-NASTROJE … K8-HOTOVO), pokud je
+  - type: textarea
+    id: popis
+    attributes:
+      label: Popis a výpis (bez klíče a bez tajemství)
+      render: text
+    validations:
+      required: true

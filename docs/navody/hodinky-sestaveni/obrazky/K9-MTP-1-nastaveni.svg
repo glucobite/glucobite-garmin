@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, 'Segoe UI Variable', Arial, sans-serif">
+  <!-- ILUSTRACE pro navod K9 - prepnuti hodinek do rezimu prenosu souboru (MTP), krok 1/3.
+       Kreslene, bez log. Nazvy polozek podle oficialniho manualu fenix 8 (Watch Settings > System > Advanced > USB Mode).
+       Barvy GlucoBite: tyrkys #23a89c, svetly #4ecfc1, tma #072126. Prevod do PNG: headless Edge, okno 1280x720.
+       RUN4-NAVOD, 30. 10. 2026; upravujte primo toto SVG. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8f8"/>
+      <stop offset="1" stop-color="#e3eeed"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a3038"/>
+      <stop offset="1" stop-color="#072126"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0b2a2e" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="disp"><circle cx="340" cy="360" r="196"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <!-- ===== Hodinky ===== -->
+  <g transform="translate(44,0)">
+  <g filter="url(#sh)">
+    <path d="M285 120 h110 l-10 -110 h-90 Z" fill="#3a4146"/>
+    <path d="M285 600 h110 l-10 110 h-90 Z" fill="#3a4146"/>
+    <circle cx="340" cy="360" r="244" fill="#4b5459"/>
+    <circle cx="340" cy="360" r="226" fill="#2a2f33"/>
+    <circle cx="340" cy="360" r="200" fill="url(#face)"/>
+    <rect x="574" y="248" width="18" height="46" rx="5" fill="#4b5459"/>
+    <rect x="574" y="426" width="18" height="46" rx="5" fill="#4b5459"/>
+    <rect x="88" y="228" width="18" height="40" rx="5" fill="#4b5459"/>
+    <rect x="88" y="340" width="18" height="40" rx="5" fill="#23a89c"/>
+    <rect x="88" y="452" width="18" height="40" rx="5" fill="#4b5459"/>
+  </g>
+  <circle cx="97.0" cy="360.0" r="34" fill="none" stroke="#23a89c" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="54" y="422.0" text-anchor="middle" font-size="16" font-weight="600" fill="#0b4d47">podržet</text>
+  <text x="54" y="442.0" text-anchor="middle" font-size="16" font-weight="600" fill="#0b4d47">MENU</text>
+  <g clip-path="url(#disp)" text-anchor="middle">
+    <text x="340" y="232" font-size="24" font-weight="600" fill="#4ecfc1">Watch Settings</text>
+    <line x1="230" y1="250" x2="450" y2="250" stroke="#4ecfc1" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="260" y="279.0" width="160" height="14" rx="7" fill="#eaf6f4" fill-opacity="0.22"/>
+    <rect x="170" y="330.0" width="340" height="60" rx="30" fill="#23a89c"/>
+    <text x="340" y="370.0" font-size="30" font-weight="600" fill="#ffffff">System</text>
+    <rect x="260" y="427.0" width="160" height="14" rx="7" fill="#eaf6f4" fill-opacity="0.22"/>
+    <text x="340" y="520" font-size="15" fill="#eaf6f4" fill-opacity="0.55">⌄</text>
+  </g>
+  </g>
+
+  <!-- ===== Popis kroku ===== -->
+  <circle cx="720" cy="118" r="30" fill="#23a89c"/>
+  <text x="720" y="129" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">1</text>
+  <text x="766" y="112" font-size="15" fill="#3b4a4d">Krok 1 ze 3 · režim přenosu souborů (MTP)</text>
+  <text x="766" y="140" font-size="27" font-weight="700" fill="#072126">Otevřete nastavení systému</text>
+  <rect x="690" y="184" width="560" height="46" rx="10" fill="#ffffff" stroke="#cfe3e0"/>
+  <text x="706" y="214" font-size="16"><tspan fill="#3b4a4d">Watch Settings</tspan><tspan fill="#9aa7a9">  ›  </tspan><tspan font-weight="700" fill="#0b4d47">System</tspan><tspan fill="#9aa7a9">  ›  </tspan><tspan fill="#9aa7a9">Advanced</tspan><tspan fill="#9aa7a9">  ›  </tspan><tspan fill="#9aa7a9">USB Mode</tspan><tspan fill="#9aa7a9">  ›  </tspan><tspan fill="#9aa7a9">MTP</tspan></text>
+  <text x="690" y="290" font-size="21" fill="#1f2328">Na ciferníku podržte tlačítko MENU</text>
+  <text x="690" y="324" font-size="21" fill="#1f2328">(u fēnixu 8 prostřední levé).</text>
+  <text x="690" y="358" font-size="21" fill="#1f2328">Vyberte Watch Settings (Nastavení hodinek)</text>
+  <text x="690" y="392" font-size="21" fill="#1f2328">a v něm System (Systém).</text>
+  <rect x="690" y="470" width="560" height="132" rx="12" fill="#e3f4f2" stroke="#23a89c" stroke-opacity="0.45"/>
+  <text x="708" y="502" font-size="16" font-weight="700" fill="#0b4d47">Jiný model = jiná cesta (podle manuálu Garmin):</text>
+  <text x="708" y="532" font-size="15.5" fill="#1f2328">fēnix 8: MENU › Watch Settings › System › Advanced › USB Mode</text>
+  <text x="708" y="558" font-size="15.5" fill="#1f2328">fēnix 7, Forerunner 255: MENU › System › USB Mode</text>
+  <text x="708" y="584" font-size="15.5" fill="#1f2328">Venu 4, vívoactive 6: Settings › System › Advanced › USB Mode</text>
+
+  <!-- ===== Stitek Ilustrace ===== -->
+  <rect x="1150" y="676" width="112" height="28" rx="14" fill="#072126" fill-opacity="0.85"/>
+  <text x="1206" y="695" text-anchor="middle" font-size="13.5" fill="#eaf6f4" letter-spacing="0.5">Ilustrace</text>
+</svg>

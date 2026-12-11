@@ -1,0 +1,38 @@
+<!--
+  ⭐⭐ COMPLICATION „GB IOB" (1.28.0, 30. 9. 2026) — viz `source/GlucoBiteComplication.mc`.
+
+  * `id="0"` = `GlucoBiteComplication.ID_IOB`. ⛔ NEMĚNIT: ciferník, který má
+    pole nastavené na tuhle complication, by o něj po aktualizaci přišel.
+  * `access="public"` = vybrat ji může jakýkoli ciferník (Face It, editor
+    ciferníku na fēnixu 8, ciferníky třetích stran, které hledají podle popisku).
+  * Ciferníky CIQ complications hledají PODLE POPISKU (`longLabel`) ⇒ „GB IOB"
+    je rozhraní, ⛔ ne kosmetika.
+  * `icon` — u public/protected complication se chce SVG (vývojáři, SDK 8.x;
+    ❔ oficiálně nedoloženo, proto raději s ikonou).
+  * Syntaxe podle fungujících publikujících aplikací (zdroje v
+    `docs/tester1/zaznamy/W128.md`). ⚠️ Ověří až build — Monkey C se v sandboxu
+    nepřekládá.
+  🧯 Vyjmutí: smazat celou složku `resources/complications/` (postup v W128.md).
+-->
+<complications>
+    <complication id="0" access="public"
+        longLabel="@Strings.ComplIobLong"
+        shortLabel="@Strings.ComplIobShort"
+        icon="@Drawables.ComplicationIcon">
+        <faceIt defaultText="@Strings.ComplIobLong" />
+    </complication>
+    <!--
+      ⭐⭐ 1.29.0 (W-CIF, 23. 10. 2026): „GB DATA" pro ciferník GlucoBite Face.
+      * `access="private"` = vidí ji ⛔ JEN aplikace podepsané naším
+        `developer_key` (dokumentace SDK „Complications") ⇒ glykémii ⛔ nepřečte
+        cizí ciferník ani Face It. Ciferník se proto podepisuje stejným klíčem.
+      * `id="1"` ⛔ NEMĚNIT. Max 4 complications na aplikaci (kompilátor) ⇒ volné 2.
+      * Formát hodnoty: `source/GlucoBiteComplication.mc` (`ID_DATA`).
+    -->
+    <complication id="1" access="private"
+        longLabel="@Strings.ComplDataLong"
+        shortLabel="@Strings.ComplDataShort"
+        icon="@Drawables.ComplicationIcon">
+        <!-- 🪤 `faceIt` u `private` kompilátor ODMÍTNE („not supported … Change the access"). -->
+    </complication>
+</complications>

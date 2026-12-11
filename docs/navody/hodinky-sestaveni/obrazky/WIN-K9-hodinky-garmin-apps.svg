@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, 'Segoe UI Variable', Arial, sans-serif">
+  <!-- ILUSTRACE pro navod K9 (RUN4-NAVOD, 30. 10. 2026): Pruzkumnik Windows 11 + hodinky na USB.
+       Kreslene, bez log. Barvy GlucoBite: tyrkys #23a89c, svetly #4ecfc1, tma #072126.
+       Prevod do PNG: headless Edge, okno 1280x720. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f8f8"/>
+      <stop offset="1" stop-color="#e3eeed"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a3038"/>
+      <stop offset="1" stop-color="#072126"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0b2a2e" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- ===== Notebook ===== -->
+  <g filter="url(#sh)">
+    <rect x="40" y="36" width="820" height="570" rx="20" fill="#2a2f33"/>
+    <path d="M10 606 H890 L870 640 Q866 646 858 646 H42 Q34 646 30 640 Z" fill="#c9d1d4"/>
+    <rect x="390" y="606" width="120" height="8" rx="4" fill="#aeb8bc"/>
+  </g>
+  <!-- USB port na boku -->
+  <rect x="876" y="616" width="12" height="10" rx="2" fill="#7d878b"/>
+
+  <!-- ===== Okno Pruzkumnika (obrazovka) ===== -->
+  <clipPath id="scr"><rect x="54" y="50" width="792" height="542" rx="8"/></clipPath>
+  <g clip-path="url(#scr)">
+    <rect x="54" y="50" width="792" height="542" fill="#ffffff"/>
+    <!-- titulek s kartou -->
+    <rect x="54" y="50" width="792" height="40" fill="#eef1f4"/>
+    <path d="M62 90 V62 Q62 56 68 56 H250 Q256 56 256 62 V90 Z" fill="#f9fafb"/>
+    <rect x="74" y="66" width="16" height="12" rx="2" fill="#f2c14e"/>
+    <rect x="74" y="63" width="8" height="4" rx="1" fill="#e0a92e"/>
+    <text x="98" y="77" font-size="13" fill="#1f2328">APPS</text>
+    <text x="236" y="77" font-size="13" fill="#5b6470">✕</text>
+    <text x="270" y="78" font-size="16" fill="#5b6470">+</text>
+    <text x="728" y="77" font-size="14" fill="#3b424a">—</text>
+    <rect x="770" y="66" width="11" height="11" fill="none" stroke="#3b424a" stroke-width="1.3"/>
+    <text x="812" y="77" font-size="14" fill="#3b424a">✕</text>
+
+    <!-- radek s adresou -->
+    <rect x="54" y="90" width="792" height="44" fill="#f9fafb"/>
+    <g fill="none" stroke="#6b737c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M78 112 h12 M78 112 l5 -5 M78 112 l5 5"/>
+      <path d="M118 112 h-12 M118 112 l-5 -5 M118 112 l-5 5" stroke="#b8bec4"/>
+      <path d="M140 118 v-12 M140 106 l-5 5 M140 106 l5 5"/>
+      <path d="M170 107 a6 6 0 1 0 2 6 M172 103 v5 h-5"/>
+    </g>
+    <rect x="190" y="99" width="460" height="26" rx="5" fill="#ffffff" stroke="#d4d9de"/>
+    <rect x="200" y="106" width="13" height="10" rx="1.5" fill="#4a90d9"/>
+    <rect x="203" y="116" width="7" height="2" fill="#4a90d9"/>
+    <text x="222" y="116" font-size="12.5" fill="#1f2328">Tento počítač  ›  fēnix 9 Pro  ›  Internal Storage  ›  GARMIN  ›  <tspan font-weight="600">APPS</tspan></text>
+    <rect x="660" y="99" width="176" height="26" rx="5" fill="#ffffff" stroke="#d4d9de"/>
+    <text x="672" y="116" font-size="12" fill="#8a929a">Hledat v: APPS</text>
+    <circle cx="818" cy="110" r="5" fill="none" stroke="#6b737c" stroke-width="1.5"/>
+    <path d="M822 114 l4 4" stroke="#6b737c" stroke-width="1.5"/>
+
+    <!-- prikazovy radek -->
+    <rect x="54" y="134" width="792" height="38" fill="#ffffff"/>
+    <line x1="54" y1="172" x2="846" y2="172" stroke="#e6e9ec"/>
+    <text x="72" y="158" font-size="12.5" fill="#1f2328">⊕  Nový</text>
+    <text x="150" y="158" font-size="12.5" fill="#8a929a">✂     ⧉     ⎘</text>
+    <text x="290" y="158" font-size="12.5" fill="#1f2328">⇅  Seřadit</text>
+    <text x="380" y="158" font-size="12.5" fill="#1f2328">☰  Zobrazit</text>
+    <text x="480" y="158" font-size="14" fill="#1f2328">···</text>
+
+    <!-- navigacni panel -->
+    <rect x="54" y="173" width="190" height="391" fill="#fbfcfc"/>
+    <line x1="244" y1="173" x2="244" y2="564" stroke="#e6e9ec"/>
+    <g font-size="12.5" fill="#1f2328">
+      <text x="80" y="200">Domů</text>
+      <text x="80" y="226">Plocha</text>
+      <text x="80" y="252">Stažené soubory</text>
+      <text x="80" y="278">Dokumenty</text>
+      <text x="80" y="304">Obrázky</text>
+    </g>
+    <g fill="#9aa3ab">
+      <rect x="64" y="191" width="10" height="10" rx="2"/>
+      <rect x="64" y="217" width="10" height="10" rx="2" fill="#5aa0e6"/>
+      <rect x="64" y="243" width="10" height="10" rx="2" fill="#3aa36e"/>
+      <rect x="64" y="269" width="10" height="10" rx="2" fill="#5a86c8"/>
+      <rect x="64" y="295" width="10" height="10" rx="2" fill="#c9792f"/>
+    </g>
+    <line x1="64" y1="318" x2="232" y2="318" stroke="#e6e9ec"/>
+    <text x="80" y="342" font-size="12.5" fill="#1f2328">Tento počítač</text>
+    <rect x="64" y="333" width="11" height="8" rx="1.5" fill="#4a90d9"/>
+    <rect x="58" y="354" width="180" height="26" rx="5" fill="#e3f4f2"/>
+    <rect x="58" y="359" width="3" height="16" rx="1.5" fill="#23a89c"/>
+    <text x="96" y="372" font-size="12.5" fill="#0b4d47" font-weight="600">fēnix 9 Pro</text>
+    <circle cx="84" cy="367" r="6" fill="none" stroke="#23a89c" stroke-width="2"/>
+    <text x="112" y="398" font-size="12.5" fill="#1f2328">Internal Storage</text>
+    <text x="128" y="424" font-size="12.5" fill="#1f2328">GARMIN</text>
+    <text x="144" y="450" font-size="12.5" fill="#1f2328" font-weight="600">APPS</text>
+    <text x="80" y="490" font-size="12.5" fill="#1f2328">Síť</text>
+    <rect x="64" y="481" width="10" height="10" rx="2" fill="#9aa3ab"/>
+
+    <!-- obsah slozky -->
+    <g font-size="12" fill="#5b6470">
+      <text x="268" y="196">Název</text>
+      <text x="560" y="196">Datum změny</text>
+      <text x="720" y="196">Typ</text>
+    </g>
+    <line x1="256" y1="206" x2="840" y2="206" stroke="#eceff1"/>
+
+    <g font-size="12.5" fill="#1f2328">
+      <!-- slozky -->
+      <g>
+        <rect x="268" y="217" width="16" height="12" rx="2" fill="#f2c14e"/><rect x="268" y="214" width="8" height="4" rx="1" fill="#e0a92e"/>
+        <text x="294" y="228">DATA</text><text x="560" y="228" fill="#5b6470">30. 10. 2026 17:41</text><text x="720" y="228" fill="#5b6470">Složka souborů</text>
+      </g>
+      <g>
+        <rect x="268" y="245" width="16" height="12" rx="2" fill="#f2c14e"/><rect x="268" y="242" width="8" height="4" rx="1" fill="#e0a92e"/>
+        <text x="294" y="256">LOGS</text><text x="560" y="256" fill="#5b6470">30. 10. 2026 17:41</text><text x="720" y="256" fill="#5b6470">Složka souborů</text>
+      </g>
+      <g>
+        <rect x="268" y="273" width="16" height="12" rx="2" fill="#f2c14e"/><rect x="268" y="270" width="8" height="4" rx="1" fill="#e0a92e"/>
+        <text x="294" y="284">SETTINGS</text><text x="560" y="284" fill="#5b6470">30. 10. 2026 17:41</text><text x="720" y="284" fill="#5b6470">Složka souborů</text>
+      </g>
+      <g>
+        <rect x="268" y="301" width="16" height="12" rx="2" fill="#f2c14e"/><rect x="268" y="298" width="8" height="4" rx="1" fill="#e0a92e"/>
+        <text x="294" y="312">TEMP</text><text x="560" y="312" fill="#5b6470">30. 10. 2026 17:41</text><text x="720" y="312" fill="#5b6470">Složka souborů</text>
+      </g>
+
+      <!-- zvyrazneni dvou souboru -->
+      <rect x="258" y="326" width="580" height="62" rx="7" fill="#23a89c" fill-opacity="0.09" stroke="#23a89c" stroke-width="2.5"/>
+      <g>
+        <path d="M270 335 h10 l5 5 v12 h-15 Z" fill="#ffffff" stroke="#23a89c" stroke-width="1.4"/>
+        <text x="294" y="348" font-weight="600" fill="#0b4d47">GlucoBiteWidget-fenix9pro43mm.prg</text>
+        <text x="560" y="348" fill="#3b424a">30. 10. 2026 17:45</text><text x="720" y="348" fill="#3b424a">Soubor PRG</text>
+      </g>
+      <g>
+        <path d="M270 363 h10 l5 5 v12 h-15 Z" fill="#ffffff" stroke="#23a89c" stroke-width="1.4"/>
+        <text x="294" y="376" font-weight="600" fill="#0b4d47">GlucoBiteFace-fenix9pro43mm.prg</text>
+        <text x="560" y="376" fill="#3b424a">30. 10. 2026 17:45</text><text x="720" y="376" fill="#3b424a">Soubor PRG</text>
+      </g>
+    </g>
+
+    <!-- stavovy radek -->
+    <rect x="54" y="564" width="792" height="28" fill="#f9fafb"/>
+    <text x="68" y="583" font-size="12" fill="#5b6470">6 položek</text>
+  </g>
+
+  <!-- ===== Hodinky ===== -->
+  <g filter="url(#sh)">
+    <!-- reminek -->
+    <path d="M1035 150 h90 l-8 -110 h-74 Z" fill="#3a4146"/>
+    <path d="M1035 450 h90 l-8 110 h-74 Z" fill="#3a4146"/>
+    <!-- konektor nabijeni (spodni strana) -->
+    <rect x="1066" y="458" width="28" height="22" rx="5" fill="#2a2f33"/>
+    <!-- pouzdro -->
+    <circle cx="1080" cy="300" r="152" fill="#4b5459"/>
+    <circle cx="1080" cy="300" r="140" fill="#2a2f33"/>
+    <circle cx="1080" cy="300" r="122" fill="url(#face)"/>
+    <!-- tlacitka -->
+    <rect x="1226" y="230" width="14" height="34" rx="4" fill="#4b5459"/>
+    <rect x="1226" y="336" width="14" height="34" rx="4" fill="#4b5459"/>
+    <rect x="920" y="214" width="14" height="30" rx="4" fill="#4b5459"/>
+    <rect x="920" y="285" width="14" height="30" rx="4" fill="#4b5459"/>
+    <rect x="920" y="356" width="14" height="30" rx="4" fill="#4b5459"/>
+  </g>
+  <!-- ===== USB kabel ===== -->
+  <path d="M888 621 C 960 621, 960 560, 1000 540 S 1080 520, 1080 478" fill="none" stroke="#3a4146" stroke-width="7" stroke-linecap="round"/>
+  <path d="M888 621 C 960 621, 960 560, 1000 540 S 1080 520, 1080 478" fill="none" stroke="#5c666c" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <rect x="884" y="613" width="18" height="16" rx="3" fill="#4a5257"/>
+
+  <!-- displej: rezim USB -->
+  <g text-anchor="middle">
+    <g fill="none" stroke="#4ecfc1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1080 330 v-76"/>
+      <path d="M1068 266 l12 -16 l12 16"/>
+      <path d="M1080 302 l-22 -14 v-12"/>
+      <path d="M1080 292 l22 -14 v-10"/>
+    </g>
+    <circle cx="1058" cy="272" r="5" fill="#4ecfc1"/>
+    <rect x="1096" y="262" width="12" height="10" fill="#4ecfc1"/>
+    <circle cx="1080" cy="338" r="9" fill="#4ecfc1"/>
+    <text x="1080" y="378" font-size="20" font-weight="600" fill="#eaf6f4">Připojeno</text>
+  </g>
+  <text x="1080" y="618" text-anchor="middle" font-size="15" fill="#3b4a4d">fēnix 9 Pro (43 mm)</text>
+
+  <!-- ===== Stitek Ilustrace ===== -->
+  <rect x="1150" y="676" width="112" height="28" rx="14" fill="#072126" fill-opacity="0.85"/>
+  <text x="1206" y="695" text-anchor="middle" font-size="13.5" fill="#eaf6f4" letter-spacing="0.5">Ilustrace</text>
+</svg>

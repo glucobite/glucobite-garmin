@@ -1,0 +1,22 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">GlucoBite</string>
+
+    <!--
+      ⭐ 1.28.1: `SettingPairCodeTitle` / `SettingPairCodePrompt` (formulář App
+      Settings pro starou cestu párování) smazány spolu s `properties.xml`
+      a `settings/settings.xml` — viz `docs/tester1/zaznamy/W1281.md`.
+    -->
+
+    <!--
+      ⭐ 1.28.0: popisky complication „GB IOB" (`resources/complications/`).
+      ⚠️ `ComplIobLong` je to, podle čeho ciferníky complication HLEDAJÍ —
+         ⛔ neměnit bez důvodu. `ComplIobShort` má nejvýš 5 znaků (kruhové pole).
+      📌 Jen jeden jazyk (jako celý widget): texty jsou zkratky, ⛔ ne věty.
+      🧯 Při vyjmutí complication smazat oba řádky.
+    -->
+    <string id="ComplIobLong">GB IOB</string>
+    <string id="ComplIobShort">IOB</string>
+    <!-- ⭐ 1.29.0: „GB DATA" (private) — ciferník GlucoBite Face ji hledá podle `ComplDataLong`. -->
+    <string id="ComplDataLong">GB DATA</string>
+    <string id="ComplDataShort">GBD</string>
+</strings>

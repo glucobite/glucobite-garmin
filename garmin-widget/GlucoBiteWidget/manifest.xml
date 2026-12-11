@@ -1,0 +1,282 @@
+<?xml version="1.0"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application
+        id="00000000-0000-4000-8000-000000000001"
+        type="widget"
+        name="@Strings.AppName"
+        entry="GlucoBiteWidgetApp"
+        launcherIcon="@Drawables.LauncherIcon"
+        minApiLevel="5.0.0"
+        version="1.31.0">
+
+        <!--
+          ═══ minApiLevel 3.2.0 → 5.0.0 (2026-08-27) ═══
+
+          ⚠️ TOHLE JE ROZHODNUTÍ S CENOU. Přečti si ji dřív, než sem sáhneš.
+
+          PROČ NAHORU
+          ‾‾‾‾‾‾‾‾‾‾‾
+          `minApiLevel` 3.2.0 bylo sebeomezení bez užitku: seznam
+          `<iq:products>` níž stejně nepustí dovnitř žádný starší model.
+          Diagnostika na reálném Venu Sq 2 hlásí Connect IQ **5.0.0**,
+          fēnix 8 má **6.0**. Obě zařízení tedy 5.0.0 zvládnou.
+
+          ⭐ 5.0.0 JE STROP, NE VOLBA. Venu Sq 2 má maximum přesně 5.0
+          (developer.garmin.com/connect-iq/compatible-devices, ověřeno
+          27. 8. 2026). Dokud je `venusq2` v seznamu produktů, **nic nad
+          5.0.0 se použít nedá** — ani `getHeartRateZones2` (5.2.2), ani
+          `upcomingSleepTime` (6.0.0), ani `Weather.uvIndex` (5.1.0).
+
+          CO TO REÁLNĚ ODEMKLO — UPŘÍMNĚ: SKORO NIC
+          ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+          Rešerše celého rozsahu 3.2.0 → 5.0.0 (viz
+          `garmin-widget/docs/RESEARCH-API-3.2-vs-5.0-2026-08-27.md`)
+          našla pro nás použitelné jediné dvě věci:
+            1. `ActivityMonitor.Info.stressScore` (5.0.0) — 30s klouzavý
+               průměr stresu. ⛔ ZÁMĚRNĚ NESBÍRÁME: `SensorHistory
+               .getStressHistory` (3.3.0) dodává tutéž veličinu s historií.
+               Přidat ji by znamenalo druhou, skoro shodnou metriku
+               v LÉKAŘSKÉM datovém řetězci — to je riziko záměny, ne přínos.
+            2. `Toybox.Complications` (4.2.0) — glykémie na ciferník.
+               ~~⛔ **Z aplikace typu `widget` to NEJDE** (permission
+               `ComplicationProvider` je pro `widget` neplatná). Vyžaduje
+               přepnout `type="widget"` → `type="watch-app"`, což je
+               samostatné rozhodnutí. Viz backlog GB-CIQ-COMPL.~~
+               ⭐⭐ OPRAVENO 30. 9. 2026 (1.28.0, W50): tvrzení výš se
+               ⛔ NEPOTVRDILO. (a) Oprávnění se jmenuje
+               `ComplicationPublisher`, ⛔ ne `ComplicationProvider`.
+               (b) Varování „invalid for app type widget" hlásí SDK jen
+               u zařízení BEZ CIQ 4 — na CIQ 4+ se `widget` staví jako
+               „super app" a oprávnění projde; widgety ve Store ho mají
+               (CGM Connect Widget, OWM Weather — typ 3 = widget).
+               Rešerše: `docs/tester1/VYZKUM-CIFERNIK.md`, zdroje
+               `docs/tester1/zaznamy/W128.md`. Všech 6 našich cílů má
+               API ≥ 4.2 (Venu Sq 2 = 5.0) ⇒ 1.28.0 publikuje
+               complication „GB IOB" (`GlucoBiteComplication.mc`).
+               ⚠️ OVĚŘÍ AŽ BUILD. Kdyby ho SDK pro `widget` odmítlo,
+               postup vyjmutí je v W128.md (⛔ nepřepínat na
+               `watch-app` potichu — jiný typ, jiné místo v menu).
+          Všechno ostatní, co sbíráme, je ≤ 3.3.0 a fungovalo i předtím.
+
+          ⛔ CENA — CO TÍM ZTRÁCÍME
+          ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+          Čím výš je `minApiLevel`, tím míň modelů půjde LATER přidat.
+          Pod 5.0.0 se **nevejdou** mj.:
+            • fēnix 7 / 7 Pro, epix 2 (max CIQ 4.x)
+            • Venu 2 / 2S / 2 Plus, vívoactive 4
+            • Forerunner 245/645/945 a starší
+          Zároveň: uživatel Venu Sq 2, který má **starý firmware** (CIQ < 5.0),
+          si widget nenainstaluje, dokud hodinky neaktualizuje.
+          → Kdo bude chtít přidat kterýkoli model z výčtu výše, musí
+            `minApiLevel` zase SNÍŽIT. Dnes ho to nic nestojí, protože na
+            5.0.0 nevisí ani jedna řádka kódu (viz bod 1 výše).
+
+          🔍 K OVĚŘENÍ PŘI PRVNÍM BUILDU
+          ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾
+          Maximální API level zařízení hlásí **nainstalované SDK**, ne
+          dokumentace. Kdyby build spadl hláškou ve smyslu „minApiLevel
+          exceeds the API level supported by device venusq2", je SDK starší
+          než zařízení → buď aktualizovat SDK, nebo `minApiLevel` vrátit
+          na 4.2.0 (Complications) / 3.2.0 (původní stav).
+          ⭐ Snížení zpět je BEZPEČNÉ — žádný kód na 5.0.0 nezávisí.
+        -->
+
+        <!--
+          ⭐ CÍLOVÁ ZAŘÍZENÍ (rozšířeno 2026-08-27)
+
+          Do 27. 8. tu byl jediný model (venusq2). Widget ale míří i na
+          **fēnix 8**, který je ovládaný TLAČÍTKY a má KULATÝ displej — dvě
+          věci, kvůli kterým se přepisovalo UI:
+            * navigace jede přes `WatchUi.BehaviorDelegate`
+              (`onNextPage`/`onPreviousPage`/`onSelect`/`onBack`), což si
+              Garmin namapuje na tlačítka i na dotyk. ⛔ Žádné `onSwipe`.
+            * u kulatého displeje se šířka řádku počítá z tětivy kružnice —
+              viz `GlucoBiteDraw.inset()` a `GlucoBiteDraw.basePad()`.
+
+          ⚠️ ID PRODUKTŮ NEJSOU ODHADNUTÁ. Odpovídají názvům adresářů
+          v nainstalovaném SDK (`…/Garmin/ConnectIQ/Devices/`), ověřeno
+          27. 8. 2026. Kdyby některý model v SDK chyběl, build pro něj skončí
+          hláškou „unknown product" — pak ten řádek zakomentovat, ne hádat
+          jiné jméno.
+
+          ⭐ ROZMĚRY A TVARY — z Connect IQ Device Reference, staženo
+          3. 9. 2026 (https://developer.garmin.com/connect-iq/device-reference/).
+          ⚠️ Jsou tu jen jako KONTROLA očekávání; ⛔ v kódu není ani jedno
+          z těch čísel a nemá být (viz hlavička `GlucoBiteDraw`). Pravdu při
+          buildu říká nainstalované SDK — `docs/prirucka/20-BUILD-WIDGET.md`,
+          sekce 3C KROK 0b čte `compiler.json`.
+            venusq2           320×360  hranatý  AMOLED  dotyk  API 5.0
+            fenix843mm        416×416  KULATÝ   AMOLED  dotyk  API 6.0
+            fenix847mm        454×454  KULATÝ   AMOLED  dotyk  API 6.0
+            fenix8solar47mm   260×260  KULATÝ   MIP     dotyk  API 6.0
+            fenix8solar51mm   280×280  KULATÝ   MIP     dotyk  API 6.0
+            fenix8pro47mm     454×454  KULATÝ   AMOLED  dotyk  API 6.0
+          ⭐⭐ NEJMENŠÍ CÍL JE `fenix8solar47mm` (260×260), ⛔ NE ten největší.
+          Na něm je rozvržení nejtěsnější — patička tam vychází na ~128 px
+          (dopočet ve `GlucoBiteDraw.footerHints`). ⛔ Kdo bude rozvržení
+          ladit, ať ho ladí na tomhle modelu, ⛔ ne na 454×454.
+          🪤 A POZOR: fēnix 8 DOTYK MÁ (všechny varianty včetně Solar) —
+          do W40 se v projektu tvrdilo, že nemá. Ovládání tlačítky je přesto
+          povinné dál; proč, je v hlavičce `GlucoBiteDelegate.mc`.
+
+          🔍 K OVĚŘENÍ PŘI PRVNÍM BUILDU (nedá se zjistit ze zdrojáku):
+            1. ⚠️⚠️ že fēnix 8 vůbec bere `type="widget"`. ⭐ Rešerše W40 to
+               NEROZHODLA a je v ní rozpor, který je potřeba znát:
+                 ⛔ PROTI: „Compatible Devices" u fēnixu 8 mezi typy aplikací
+                    „Widgets" NEUVÁDÍ (od fēnixu 7 výš), stejně tak uživatelský
+                    manuál fēnix 8 zná jen Watch Faces / Device Apps / Data
+                    Fields / Music a mluví o „glances list".
+                 ⭐ PRO: „Compatible Devices" neuvádí „Widgets" ⛔ ANI
+                    u `venusq2` — a na něm widget prokazatelně BĚŽÍ, denně,
+                    od dubna 2026. Ta absence tedy ⛔ NENÍ důkaz, že to
+                    nepojede. Device Reference navíc u fēnixu 8 řádek
+                    „Widget — 786432 B" pořád má a `manifest` typ `widget`
+                    dál dokumentuje jako platný.
+                 ❓ Výslovné prohlášení Garminu, že by `type="widget"` byl
+                    zrušený, se ⛔ NENAŠLO.
+               ⭐ ZÁVĚR: postavit to jako `widget` a nechat rozhodnout
+               zařízení. ⛔ Nepřepisovat na `watch-app` dopředu — je to jiný
+               typ aplikace, jiné místo v menu a Venu Sq 2 by se tím rozbilo.
+               Kdyby se widget na fēnixu 8 po sideloadu vůbec neobjevil,
+               TEPRVE PAK je `type="watch-app"` + `getGlanceView()` ta cesta
+               (paměťový limit mají oba typy stejný, 786 432 B).
+            2. že se launcher ikona (SVG) vykreslí i ve větším rozlišení
+               (⚠️ Device Reference chce 65×65 u 47mm modelů proti 40×40
+               u Venu Sq 2 — tedy víc než 2,5× plochy),
+            3. jak vypadá stránka s párovacím kódem na kulatém displeji —
+               ⚠️ a to na 260×260, ⛔ ne na 454×454.
+
+          Další modely téže rodiny, které SDK zná a dají se přidat stejně:
+            fenixe, fenix943mm, fenix947mm, fenix9pro43mm, fenix9pro47mm,
+            fenix9pro51mm, epix2pro42mm, epix2pro47mm, epix2pro51mm, venu3,
+            venu3s, vivoactive5, vivoactive6, venusq2m.
+          ⚠️ Každý přidaný model = další zařízení, na kterém se má UI ověřit.
+          Přidávat po ověření, ne dopředu.
+
+          ⭐ #15 (27. 10. 2026, widget 1.31.0 — verze beze změny): seznam rozšířen
+          na VŠECH 69 modelů ze SDK 9.2.0 s CIQ ≥ 5.0, glance a watchface, které
+          prošly překladem (G6 29 8xx B na všech) a simulátorem. Výsledky po
+          modelech: `docs/MATICE-HODINEK-GARMIN.md` (+ `.json`). ⚠️ Fyzicky
+          ověřené jsou jen Venu Sq 2 a vívoactive 6. ⭐ Nejmenší displej je teď
+          fr255s / fr255sm (218×218 MIP), ne fēnix 8 Solar 47 mm.
+        -->
+        <iq:products>
+            <!-- #15 (27. 10. 2026): vsechny modely ze SDK 9.2.0 od generace Venu Sq 2 (CIQ >= 5.0, glance + watchface),
+                 ktere prosly prekladem a simulatorem. Matice: docs/MATICE-HODINEK-GARMIN.md (+ .json).
+                 ⛔ Instinct 3 Solar 45/50 mm, Instinct E 40/45 mm ZAMERNE NE: pozadi 32 kB (34 490 > 32 768 B),
+                 glance 32 kB, displej 1 bit. ID = slozky v SDK Devices/, ⛔ nehadat. -->
+            <iq:product id="approachs50"/>
+            <iq:product id="approachs7042mm"/>
+            <iq:product id="approachs7047mm"/>
+            <iq:product id="d2airx10"/>
+            <iq:product id="d2mach1"/>
+            <iq:product id="d2mach2"/>
+            <iq:product id="d2mach2pro"/>
+            <iq:product id="descentg2"/>
+            <iq:product id="descentmk343mm"/>
+            <iq:product id="descentmk351mm"/>
+            <iq:product id="enduro3"/>
+            <iq:product id="epix2"/>
+            <iq:product id="epix2pro42mm"/>
+            <iq:product id="epix2pro47mm"/>
+            <iq:product id="epix2pro51mm"/>
+            <iq:product id="fenix7"/>
+            <iq:product id="fenix7pro"/>
+            <iq:product id="fenix7pronowifi"/>
+            <iq:product id="fenix7s"/>
+            <iq:product id="fenix7spro"/>
+            <iq:product id="fenix7x"/>
+            <iq:product id="fenix7xpro"/>
+            <iq:product id="fenix7xpronowifi"/>
+            <iq:product id="fenix843mm"/>
+            <iq:product id="fenix847mm"/>
+            <iq:product id="fenix8pro47mm"/>
+            <iq:product id="fenix8solar47mm"/>
+            <iq:product id="fenix8solar51mm"/>
+            <iq:product id="fenix943mm"/>
+            <iq:product id="fenix947mm"/>
+            <iq:product id="fenix9pro43mm"/>
+            <iq:product id="fenix9pro47mm"/>
+            <iq:product id="fenix9pro51mm"/>
+            <iq:product id="fenix9prosolar47mm"/>
+            <iq:product id="fenix9prosolar51mm"/>
+            <iq:product id="fenixe"/>
+            <iq:product id="fr165"/>
+            <iq:product id="fr165m"/>
+            <iq:product id="fr170"/>
+            <iq:product id="fr170m"/>
+            <iq:product id="fr255"/>
+            <iq:product id="fr255m"/>
+            <iq:product id="fr255s"/>
+            <iq:product id="fr255sm"/>
+            <iq:product id="fr265"/>
+            <iq:product id="fr265s"/>
+            <iq:product id="fr57042mm"/>
+            <iq:product id="fr57047mm"/>
+            <iq:product id="fr70"/>
+            <iq:product id="fr955"/>
+            <iq:product id="fr965"/>
+            <iq:product id="fr970"/>
+            <iq:product id="instinct3amoled45mm"/>
+            <iq:product id="instinct3amoled50mm"/>
+            <iq:product id="instinctcrossoveramoled"/>
+            <iq:product id="marq2"/>
+            <iq:product id="marq2aviator"/>
+            <iq:product id="venu2"/>
+            <iq:product id="venu2plus"/>
+            <iq:product id="venu2s"/>
+            <iq:product id="venu3"/>
+            <iq:product id="venu3s"/>
+            <iq:product id="venu441mm"/>
+            <iq:product id="venu445mm"/>
+            <iq:product id="venusq2"/>
+            <iq:product id="venusq2m"/>
+            <iq:product id="venux1"/>
+            <iq:product id="vivoactive5"/>
+            <iq:product id="vivoactive6"/>
+        </iq:products>
+
+        <iq:permissions>
+            <iq:uses-permission id="Background"/>
+            <iq:uses-permission id="Communications"/>
+            <iq:uses-permission id="SensorHistory"/>
+            <iq:uses-permission id="Fit"/>
+            <!--
+              ⚠️ CHYBĚLO (doplněno 2026-08-26).
+              `Toybox.UserProfile` je za oprávněním `UserProfile`. Bez něj
+              nefunguje ANI `getProfile().averageRestingHeartRate` (klidový tep,
+              přidaný 26. 8.), ANI `getUserActivityHistory()` (aktivity).
+              Volání by skončilo výjimkou, kterou try/catch spolkne — tedy
+              tichý výpadek přesně toho typu, jaký nám měsíc bral respiraci.
+            -->
+            <iq:uses-permission id="UserProfile"/>
+            <!--
+              ⭐ 1.28.0 (30. 9. 2026): complication „GB IOB" pro ciferníky
+              (`source/GlucoBiteComplication.mc`, publikuje JEN pozadí).
+              ⚠️ Jméno: SDK 4.2.0 beta chtělo `ComplicationsPublisher`
+              (s „s", fórum 2022); aplikace ve Store ze SDK 8.x mají
+              `ComplicationPublisher` ⇒ používá se to. Kdyby build hlásil
+              „Invalid permission provided", zkusit druhé jméno — a zapsat.
+              🧯 Vyjmutí: `docs/tester1/zaznamy/W128.md`.
+            -->
+            <iq:uses-permission id="ComplicationPublisher"/>
+            <!--
+              📌 PÁROVACÍ KÓD / APP SETTINGS — ⭐ 1.28.1 (30. 9. 2026): SMAZÁNO.
+              Stará cesta párování (kód z App Settings → `POST /garmin-ciq/pair`)
+              je pryč i s `resources/properties.xml`, `resources/settings/
+              settings.xml` a řetězci formuláře. Widget nemá žádné App
+              Settings (sideload je v Garmin Connect Mobile stejně neukazuje).
+              Párování jde jen novou cestou `/pair-init` + `/pair-poll`
+              (běžné web requesty ⇒ `Communications` výše). Oprávnění se tím
+              nemění. Záznam: `docs/tester1/zaznamy/W1281.md`.
+            -->
+        </iq:permissions>
+
+        <iq:languages>
+            <iq:language>ces</iq:language>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

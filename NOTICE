@@ -1,0 +1,19 @@
+GlucoBite for Garmin watches
+============================
+
+Copyright (c) 2026 GlucoBite contributors
+
+SPDX-License-Identifier: GPL-3.0-or-later
+Code: GNU General Public License v3.0 or later - full text in LICENSE.
+Guide and images: CC-BY-SA-4.0 - LICENSES/CC-BY-SA-4.0.txt.
+Licence overview and reasons: LICENSE-PLAN.md.
+
+GlucoBite is an application in development. You build it and use it at your own risk.
+
+Built with the Garmin Connect IQ SDK, which is NOT included in this repository and is
+subject to the Garmin Connect IQ Developer Agreement. Garmin, fenix, Forerunner, Venu,
+vivoactive and Instinct are trademarks of Garmin Ltd. or its subsidiaries, used only to
+describe compatibility. GlucoBite is not affiliated with Garmin.
+
+The names "GlucoBite", the logo and icons are not licensed under the code licence.
+See TRADEMARK.md.

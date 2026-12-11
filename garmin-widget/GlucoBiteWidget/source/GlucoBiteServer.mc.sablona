@@ -1,0 +1,45 @@
+// SABLONA - z ni garmin-widget\build-widget.ps1 vyrobi GlucoBiteServer.mc
+// (vedle, v teze slozce; ten soubor je v .gitignore a NEEDITUJE SE rucne).
+//
+// ADRESA SERVERU (vlna 2026-10, Q6, widget 1.31.0)
+//   Adresa se bere z glucobite.config.json v koreni repa, klic GB_API_BASE_URL
+//   (vzor glucobite.config.example.json). Kazdy si widget sestavi proti
+//   SVEMU serveru; v gitu zadna adresa neni.
+//   build-widget.ps1 adresu overi (jen https://, bez cesty, bez "/" na konci)
+//   a dosadi ji misto znacky @@GB_API_BASE_URL@@. Bez platne konfigurace
+//   build ZASTAVI - widget bez serveru se nepreklada.
+//
+// PROC TO NENI VLASTNI MODUL (pamet pozadi, brana G6 <= 30 500 B):
+//   Konstanty se DOPLNUJI do existujiciho modulu GlucoBitePairing (Monkey C
+//   modul smi lezet ve vice souborech). Zmereno 26. 10. 2026 hlavickou .prg
+//   (venusq2, SDK 9.2.0): takhle pozadi 29 816 B = beze zmeny proti 1.30.1;
+//   samostatny modul GlucoBiteServer by stal +44 B. Kazdy nahrany modul se
+//   plati v pozadi I v glance.
+//
+// ANOTACE (:background) NESMAZAT - bez ni by adresy nebyly v pozadi ani
+// v glance (glance = AppBase + vse (:background) + vse (:glance)) a request
+// by spadl za behu na "Symbol Not Found", prekladac to neohlida.
+//
+// ZAMERNE cele literaly, ne skladani v const (past v Monkey C, viz
+// GlucoBitePairing). Kdo pouziva co:
+//   URL_API     - GlucoBiteBackground (+ "/batch", + "/current")
+//   URL_CURRENT - GlucoBiteFetcher (popredi), GlucoBiteGlanceNet (glance)
+//   URL_INIT, URL_POLL - GlucoBitePairRequest (parovani)
+//   URL_UNPAIR  - GlucoBiteUnpairRequest (GlucoBitePairingFg, popredi)
+(:background)
+module GlucoBitePairing {
+
+    const URL_API = "@@GB_API_BASE_URL@@/api/v1/garmin-ciq";
+
+    const URL_CURRENT = "@@GB_API_BASE_URL@@/api/v1/garmin-ciq/current";
+
+    //! NOVA CESTA, krok 1 - hodinky si vyzadaji kod na displej.
+    const URL_INIT = "@@GB_API_BASE_URL@@/api/v1/garmin-ciq/pair-init";
+
+    //! NOVA CESTA, krok 3 - hodinky si vyzvednou token.
+    const URL_POLL = "@@GB_API_BASE_URL@@/api/v1/garmin-ciq/pair-poll";
+
+    //! ODPAROVANI - jediny endpoint parovani S AUTENTIZACI (Bearer device
+    //! token, ktery se rusi). Telo se neposila.
+    const URL_UNPAIR = "@@GB_API_BASE_URL@@/api/v1/garmin-ciq/unpair";
+}

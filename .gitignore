@@ -1,0 +1,24 @@
+# GlucoBite hodinky (verejne repo) - co NIKDY nepatri do gitu.
+# N10 (4. 11. 2026): bez tohoto souboru by cisty klon nehlidal klic ani vystup
+# sestaveni (scripts/sestav-hodinky.ps1, test_gitignore_hodinky_vystup).
+
+# --- vlastni klic a konfigurace ---------------------------------------
+developer_key*
+*.der
+*.pem
+glucobite.config.json
+garmin-widget/GlucoBiteWidget/manifest.vlastni.xml
+garmin-widget/GlucoBiteWidget/monkey.vlastni.jungle
+garmin-cifernik/GlucoBiteFace/manifest.vlastni.xml
+garmin-cifernik/GlucoBiteFace/monkey.vlastni.jungle
+
+# --- vystup sestaveni (.prg, kopie s adresou serveru) -----------------
+/hodinky-vystup/
+bin/
+*.prg
+*.iq
+garmin-widget/GlucoBiteWidget/source/GlucoBiteServer.mc
+
+# --- ostatni ----------------------------------------------------------
+__pycache__/
+.pytest_cache/
